@@ -1,0 +1,2 @@
+Requirement already satisfied: pyspark in c:\users\user\documents\energy_forecasting\venv\lib\site-packages (4.0.1)
+Requirement already satisfied: py4j==0.10.9.9 in c:\users\user\documents\energy_forecasting\venv\lib\site-packages (from pyspark) (0.10.9.9)
